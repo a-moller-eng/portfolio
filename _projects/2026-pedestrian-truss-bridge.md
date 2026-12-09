@@ -7,7 +7,7 @@ technologies:
   - Mechanics of Solids
   - Python
 featured: true
-image: /assets/images/truss-final-drawing.png
+image: /assets/images/truss-hero.svg
 imagealt: Dimensioned elevation of a six-panel aluminum Pratt truss, 12 m span and 2 m deep, with members color-coded by tube size
 ---
 
