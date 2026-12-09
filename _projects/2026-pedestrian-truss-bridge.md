@@ -8,7 +8,7 @@ technologies:
   - Python
 featured: true
 image: /assets/images/truss-hero.svg
-imagealt: Dimensioned elevation of a six-panel aluminum Pratt truss, 12 m span and 2 m deep, with members color-coded by tube size
+imagealt: Six-panel aluminum Pratt truss, 12 m span and 2 m deep, with members color-coded by tube size
 ---
 
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
