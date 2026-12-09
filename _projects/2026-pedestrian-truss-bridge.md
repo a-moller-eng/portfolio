@@ -319,3 +319,8 @@ Each iteration changes one thing, so the effect of each decision is visible on i
 ## Method and code
 
 I did the analysis in a short Python script, using NumPy for the linear algebra and Matplotlib for the figures. It sets up the method-of-joints equations, solves for member forces and reactions, runs the unit-load deflection, checks every member against yield, buckling and slenderness, and repeats the self-weight loop until the sizes stop changing. The iteration study reruns the same procedure for each variation. Source: [truss_analysis.py]({{ "/assets/code/truss_analysis.py" | relative_url }}).
+
+
+## AI disclosure
+
+I used Claude Opus 5.5 to double check my hand calcs, proofread my python script, and generate nice images from my rough sketches.
