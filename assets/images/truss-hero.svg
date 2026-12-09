@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="90" font-size="30" text-anchor="middle" fill="#1a1a1a">6-panel Pratt truss · 12 m span · 2 m deep · 6061-T6 aluminum · 65.2 kg</text>
+<g stroke-width="9" stroke-linecap="round">
+<line x1="72" y1="470" x2="248" y2="470" stroke="#f47230"/>
+<line x1="248" y1="470" x2="424" y2="470" stroke="#f47230"/>
+<line x1="424" y1="470" x2="600" y2="470" stroke="#f47230"/>
+<line x1="600" y1="470" x2="776" y2="470" stroke="#f47230"/>
+<line x1="776" y1="470" x2="952" y2="470" stroke="#f47230"/>
+<line x1="952" y1="470" x2="1128" y2="470" stroke="#f47230"/>
+<line x1="248" y1="294" x2="424" y2="294" stroke="#257de0"/>
+<line x1="424" y1="294" x2="600" y2="294" stroke="#257de0"/>
+<line x1="600" y1="294" x2="776" y2="294" stroke="#257de0"/>
+<line x1="776" y1="294" x2="952" y2="294" stroke="#257de0"/>
+<line x1="72" y1="470" x2="248" y2="294" stroke="#00b894"/>
+<line x1="1128" y1="470" x2="952" y2="294" stroke="#00b894"/>
+<line x1="248" y1="470" x2="248" y2="294" stroke="#6a4ce2"/>
+<line x1="424" y1="470" x2="424" y2="294" stroke="#6a4ce2"/>
+<line x1="600" y1="470" x2="600" y2="294" stroke="#6a4ce2"/>
+<line x1="776" y1="470" x2="776" y2="294" stroke="#6a4ce2"/>
+<line x1="952" y1="470" x2="952" y2="294" stroke="#6a4ce2"/>
+<line x1="248" y1="294" x2="424" y2="470" stroke="#f2a600"/>
+<line x1="424" y1="294" x2="600" y2="470" stroke="#f2a600"/>
+<line x1="600" y1="470" x2="776" y2="294" stroke="#f2a600"/>
+<line x1="776" y1="470" x2="952" y2="294" stroke="#f2a600"/>
+</g><g fill="#fff" stroke="#1a1a1a" stroke-width="2.5">
+<circle cx="72" cy="470" r="7"/>
+<circle cx="248" cy="470" r="7"/>
+<circle cx="424" cy="470" r="7"/>
+<circle cx="600" cy="470" r="7"/>
+<circle cx="776" cy="470" r="7"/>
+<circle cx="952" cy="470" r="7"/>
+<circle cx="1128" cy="470" r="7"/>
+<circle cx="248" cy="294" r="7"/>
+<circle cx="424" cy="294" r="7"/>
+<circle cx="600" cy="294" r="7"/>
+<circle cx="776" cy="294" r="7"/>
+<circle cx="952" cy="294" r="7"/>
+</g>
+<g fill="#fff" stroke="#1a1a1a" stroke-width="2.5"><path d="M72 478l-24 36h48z"/><line x1="34" y1="514" x2="110" y2="514"/><path d="M1128 478l-24 30h48z"/><circle cx="1116" cy="516" r="8"/><circle cx="1140" cy="516" r="8"/><line x1="1090" y1="526" x2="1166" y2="526"/></g>
+<line x1="170" y1="620" x2="220" y2="620" stroke="#257de0" stroke-width="10"/><text x="235" y="629" font-size="25" fill="#1a1a1a">Top chord: 2.000&quot; OD x 0.125&quot; wall</text>
+<line x1="170" y1="664" x2="220" y2="664" stroke="#00b894" stroke-width="10"/><text x="235" y="673" font-size="25" fill="#1a1a1a">End posts: 2.500&quot; OD x 0.125&quot; wall</text>
+<line x1="170" y1="708" x2="220" y2="708" stroke="#f47230" stroke-width="10"/><text x="235" y="717" font-size="25" fill="#1a1a1a">Bottom chord: 1.000&quot; OD x 0.065&quot; wall</text>
+<line x1="640" y1="620" x2="690" y2="620" stroke="#6a4ce2" stroke-width="10"/><text x="705" y="629" font-size="25" fill="#1a1a1a">Verticals: 1.250&quot; OD x 0.065&quot; wall</text>
+<line x1="640" y1="664" x2="690" y2="664" stroke="#f2a600" stroke-width="10"/><text x="705" y="673" font-size="25" fill="#1a1a1a">Diagonals: 1.250&quot; OD x 0.065&quot; wall</text>
+</svg>
